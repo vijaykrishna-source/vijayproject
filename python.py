@@ -6,3 +6,6 @@ for i in range(1,7):
         i+=1
         break
     print('vijay')
+    
+    
+print ("krishna")    
